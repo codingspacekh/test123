@@ -1,0 +1,123 @@
+@import url(https://fonts.googleapis.com/css?family=Nunito:200,300,regular,500,600,700,800,900,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic);
+
+
+body {
+  background-color: rgb(108, 108, 207);
+  font-family: 'Nunito';
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+
+.nav {
+  background-color: darkblue;
+  padding: 25px;
+  text-align: center;
+}
+
+.nav a {
+  background-color: darkcyan;
+  padding: 10px;
+  margin: 10px;
+  text-decoration: none;
+  color: whitesmoke;
+  border-radius: 5px;
+  font-weight: 700;
+  border: 1px solid white;
+}
+
+.nav a:hover {
+  box-shadow: 0 0 10px whitesmoke;
+}
+
+.banner {
+  background-color: aliceblue;
+  height: 400px;
+  background-image: url('./banner3.jpeg');
+  background-size: cover;
+}
+
+
+.banner h1 {
+  text-align: center;
+  padding-top: 100px;
+  
+}
+
+
+
+/* Outer Planet */
+
+.title {
+  padding: 10px;
+  text-align: center;
+  color: white;
+}
+
+.description {
+  color: white;
+}
+
+
+/* resize the image */
+table img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+}
+
+
+/* 1. set the border to table cell (td) */
+td {
+  border: 5px solid white;
+}
+
+/* 2. set the table to collapse its border */
+table {
+  border-collapse: collapse;
+  margin: auto;
+}
+
+tr:nth-child(1) {
+  height: 100px;
+  text-align: center;
+  padding: 10px;
+  background-color: brown;
+  color: white;
+}
+
+td:nth-child(1) {
+  width: 150px;
+}
+/* 
+tr:nth-child(even) {
+  background-color: gray;
+}
+tr:nth-child(odd) {
+  background-color: lightgray;
+} */
+
+
+.card {
+  width: 250px;
+  height: 400px;
+  border: 2px solid white;
+  display: inline-block;
+  overflow: hidden;
+  margin: 20px;
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card ul {
+  padding: 20px;
+  text-align: left;
+}
